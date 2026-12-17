@@ -1,0 +1,2 @@
+Déposez ici vos captures (.webp ou .jpg, 1600 px de large maximum, moins de 250 Ko),
+puis déclarez-les dans js/projects.js. Masquez adresses IP, noms de clients et identifiants.

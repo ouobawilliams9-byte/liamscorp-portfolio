@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liamscorp.com.bf/sitemap.xml
